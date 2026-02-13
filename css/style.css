@@ -1,0 +1,505 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Jenis Selektor: Pseudo-class */
+:root {
+    --bg-color: #111827;
+    --primary-color: #EC4899;
+    --text-color: #F9FAFB;
+    --card-color: #1F2937;
+    --border-color: #374151;
+}
+
+/* === PENGATURAN DASAR === */
+
+/* Jenis Selektor: Universal */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Jenis Selektor: Tipe (Element) */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Jenis Selektor: Tipe (Element) */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Jenis Selektor: Tipe (Element) */
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+/* Jenis Selektor: Tipe (Element) */
+ul {
+    list-style: none;
+}
+
+/* Jenis Selektor: Grouping (Pengelompokan) */
+h2,
+h3,
+h4 {
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+
+/* Jenis Selektor: Tipe (Element) */
+h2 {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+}
+
+/* Jenis Selektor: Tipe (Element) */
+h3 {
+    font-size: 1.5rem;
+}
+
+/* Jenis Selektor: Tipe (Element) */
+h4 {
+    color: var(--primary-color);
+}
+
+/* === KELAS UTAMA === */
+
+/* Jenis Selektor: Class */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Jenis Selektor: Class */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+/* Jenis Selektor: Class */
+.section-subtitle {
+    max-width: 600px;
+    margin: -1rem auto 2rem auto;
+    text-align: center;
+}
+
+/* Jenis Selektor: Class */
+.content-section {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+/* === HEADER & NAVIGASI === */
+
+/* Jenis Selektor: ID */
+#main-header {
+    background-color: rgba(17, 24, 39, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 0.75rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+#main-header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Jenis Selektor: Class */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: var(--text-color);
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+.nav-logo img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 12px;
+    border: 2px solid var(--primary-color);
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+nav ul li {
+    display: inline-block;
+    margin-left: 2rem;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+nav ul li a {
+    color: var(--text-color);
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+/* === EFEK INTERAKTIF === */
+
+/* Jenis Selektor: Descendant dan Pseudo-class */
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* Jenis Selektor: Descendant, Pseudo-class, dan Pseudo-element */
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Jenis Selektor: Descendant dan Pseudo-element */
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+/* Jenis Selektor: Descendant dan Pseudo-class */
+.hero-image img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 30px rgba(236, 72, 153, 0.5);
+}
+
+/* Jenis Selektor: Class dan Pseudo-class */
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+}
+
+/* Jenis Selektor: Class dan Pseudo-class */
+.btn:hover {
+    transform: translateY(-3px);
+    background-color: #d83c87;
+}
+
+/* Jenis Selektor: Descendant dan Pseudo-class */
+.social-links a:hover {
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* === HERO SECTION (di index.html) === */
+
+/* Jenis Selektor: ID */
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 85vh;
+    gap: 3rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+#hero .hero-intro-text {
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+#hero h1 {
+    font-size: 3.8rem;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+/* Jenis Selektor: Adjacent Sibling (Saudara Langsung) */
+#hero h1+p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+#hero .hero-image img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* === HALAMAN ABOUT YANG DETAIL (di about.html) === */
+
+/* Jenis Selektor: ID */
+#about-page {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    text-align: left;
+}
+
+/* Jenis Selektor: Class */
+.about-section {
+    padding-bottom: 2.5rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Jenis Selektor: Chained Class (Kelas Berantai) */
+.about-section.no-border {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+#about-page h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+#about-page h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+#about-page .section-subtitle {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+/* PERUBAHAN: Membuat semua paragraf di halaman about menjadi rata kiri-kanan */
+
+/* Jenis Selektor: Descendant (Turunan) */
+#about-page p {
+    text-align: justify;
+}
+
+/* Jenis Selektor: Class */
+.quote-box {
+    border-left: 4px solid var(--primary-color);
+    padding: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    background-color: var(--card-color);
+    border-radius: 0 8px 8px 0;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+.quote-box p {
+    font-style: italic;
+    color: #bdc3c7;
+}
+
+/* Jenis Selektor: Class */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Jenis Selektor: Class */
+.skill-item {
+    background-color: var(--card-color);
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+.skill-item h4 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+/* === CARD SYSTEMS (di project.html & index.html#skills) === */
+
+/* Jenis Selektor: Class */
+.card {
+    background-color: var(--card-color);
+    padding: 1.25rem;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    text-align: justify;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    height: 100%;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+.project-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+/* Jenis Selektor: Grouping (Pengelompokan) */
+.skills-card-container,
+.project-card-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Jenis Selektor: ID */
+#skills {
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* === CONTACT FORM (di index.html) === */
+
+/* Jenis Selektor: Descendant (Turunan) */
+#contact-form h2 {
+    margin-bottom: 1.5rem;
+}
+
+/* Jenis Selektor: Class */
+.form-container {
+    max-width: 600px;
+    margin: 2rem auto 0 auto;
+    text-align: left;
+}
+
+/* Jenis Selektor: Class */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* Jenis Selektor: Grouping dan Descendant */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-color);
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Jenis Selektor: Grouping, Descendant, dan Pseudo-class */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 10px rgba(236, 72, 153, 0.3);
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+.form-container .btn {
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+/* === FOOTER === */
+
+/* Jenis Selektor: Tipe (Element) */
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+    border-top: 1px solid var(--border-color);
+}
+
+/* Jenis Selektor: Class */
+.social-links {
+    margin: 1rem 0;
+}
+
+/* Jenis Selektor: Descendant (Turunan) */
+.social-links a {
+    font-size: 1.5rem;
+    margin: 0 0.75rem;
+    color: var(--text-color);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Jenis Selektor: Attribute dan Pseudo-element */
+a[target="_blank"]::after {
+    content: ' \f35d';
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 0.7rem;
+    margin-left: 4px;
+    vertical-align: super;
+}
+
+/* === MEDIA QUERIES === */
+@media (max-width: 768px) {
+
+    /* Jenis Selektor: Tipe (Element) */
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    /* Jenis Selektor: Class */
+    .hero-intro-text {
+        font-size: 1.5rem;
+    }
+
+    /* Jenis Selektor: Tipe (Element) */
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    /* Jenis Selektor: Descendant (Turunan) */
+    nav ul {
+        display: none;
+    }
+
+    /* Jenis Selektor: ID */
+    #hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 4rem;
+        min-height: auto;
+    }
+
+    /* Jenis Selektor: Descendant (Turunan) */
+    #hero .hero-image img {
+        width: 200px;
+        height: 200px;
+        margin-bottom: 2rem;
+    }
+}
+
+@media (min-width: 600px) {
+
+    /* Jenis Selektor: Grouping (Pengelompokan) */
+    .skills-card-container,
+    .project-card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
